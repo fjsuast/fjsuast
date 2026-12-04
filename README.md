@@ -5,7 +5,7 @@
 
 <div align="center">
 
-  <h1>Hi, I'm Francisco Javier Suastegui Rosales 👋</h1>
+  <h1>Hi, I'm Francisco Javier Suastegui Rosales</h1>
   <h3>Full Stack Software Developer</h3>
 
   <p>
