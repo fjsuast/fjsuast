@@ -71,8 +71,8 @@
 ## GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fjsuast&show_icons=true&hide_border=true&title_color=0B4280&icon_color=0B4280&include_all_commits=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fjsuast&layout=compact&hide_border=true&title_color=0B4280&langs_count=8" alt="Most used languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=fjsuast&show_icons=true&hide_border=true&title_color=0B4280&icon_color=0B4280&include_all_commits=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=fjsuast&layout=compact&hide_border=true&title_color=0B4280&langs_count=8" alt="Most used languages" />
 </div>
 
 <div align="center">
