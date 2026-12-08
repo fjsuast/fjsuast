@@ -15,7 +15,7 @@
   </p>
 
   <p>
-    <a href="https://fjsuast-portfolio.vercel.app/">
+    <a href="https://fjsuast-portfolio.vercel.app?utm_source=github&utm_medium=profile">
       <strong>Explore my portfolio →</strong>
     </a>
     &nbsp;·&nbsp;
