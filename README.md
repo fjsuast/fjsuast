@@ -82,7 +82,7 @@
 ## Featured work
 
 <div align="center">
-  <a href="https://fjsuast-portfolio.vercel.app/">
+  <a href="https://fjsuast-portfolio.vercel.app?utm_source=github&utm_medium=profile">
     <img src="https://img.shields.io/badge/Portfolio-Explore_my_work-0B4280?style=for-the-badge" alt="Explore portfolio" />
   </a>
   &nbsp;
